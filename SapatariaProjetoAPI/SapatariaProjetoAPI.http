@@ -1,0 +1,6 @@
+@SapatariaProjetoAPI_HostAddress = http://localhost:5157
+
+GET {{SapatariaProjetoAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
